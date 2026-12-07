@@ -1,5 +1,5 @@
 #import "../index.typ": template, tufted
-#show: template.with(title: "Curreny的博客")
+#show: template
 
 #tufted.margin-note(image("1.jpg"))
 = 博客 / Blog

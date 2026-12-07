@@ -1,6 +1,6 @@
 #import "../config.typ": template, tufted
 #import "@preview/theorion:0.4.1": *
-#show: template.with(title: "Curreny的文档")
+#show: template
 
 #{
   tufted.margin-note(image("1.jpg"))

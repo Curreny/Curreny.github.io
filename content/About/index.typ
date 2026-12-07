@@ -1,5 +1,5 @@
 #import "../../config.typ": template, tufted
-#show: template.with(title: "关于Curreny")
+#show: template
 
 #{
   tufted.margin-note(image("1.jpg"))

@@ -1,5 +1,5 @@
 #import "../index.typ": template, tufted
-#show: template.with(title: "Curreny的文档")
+#show: template
 
 #tufted.margin-note(image("1.jpg"))
 = 文档 / Doc
